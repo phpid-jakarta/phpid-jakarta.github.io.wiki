@@ -11,3 +11,12 @@ Website PHP Indonesia Chapter Jakarta bisa diakses di [https://jakarta.phpindone
 1. Sebagai media publikasi program kerja PHP Indonesia Chapter Jakarta.
 2. Sebagai media belajar dan saling berbagi pengetahuan.
 3. Sebagai media interaksi antar member PHP Indonesia
+
+## Cara berkontribusi
+[https://github.com/phpid-jakarta/phpid-jakarta.github.io/wiki/Aturan-dan-Cara-Berkontribusi](https://github.com/phpid-jakarta/phpid-jakarta.github.io/wiki/Aturan-dan-Cara-Berkontribusi)
+
+## Gitflow
+[https://github.com/phpid-jakarta/phpid-jakarta.github.io/wiki/GitFlow](https://github.com/phpid-jakarta/phpid-jakarta.github.io/wiki/GitFlow)
+
+## Setup project
+[https://github.com/phpid-jakarta/phpid-jakarta.github.io/wiki/Setup-Project](https://github.com/phpid-jakarta/phpid-jakarta.github.io/wiki/Setup-Project)
