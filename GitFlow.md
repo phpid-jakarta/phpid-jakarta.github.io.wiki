@@ -1,5 +1,3 @@
-# GITFLOW phpid-jakarta.github.io 
-
 Berikut adalah gitflow yang akan coba kita terapkan untuk memperjelas alur perubahan dari setiap kode yang ada :
 
 1. Kita akan punya 2 branch yang ada di repository utama yakni **MASTER** dan **DEVELOP**
