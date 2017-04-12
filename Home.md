@@ -1,5 +1,3 @@
-# PHP Indonesia Chapter Jakarta wiki!
-
 ## Homepage Website
 Website PHP Indonesia Chapter Jakarta bisa diakses di [https://jakarta.phpindonesia.or.id/](http://jakarta.phpindonesia.or.id/)
 
