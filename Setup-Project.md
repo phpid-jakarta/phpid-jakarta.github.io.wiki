@@ -12,7 +12,7 @@ git clone git@github.com:phpid-jakarta/phpid-jakarta.github.io.git
 2. Karena kita menggunakan platform [Jekyll](http://jekyllrb.com/) yang mana berbasis [Ruby](https://www.ruby-lang.org/en/) maka Anda harus meng-install Ruby ke dalam komputer Anda terlebih dahulu.
 Anda bisa mendownload Ruby [disini](https://www.ruby-lang.org/en/downloads/) atau bila menggunakan windows bisa download [disini](https://rubyinstaller.org/).
 
-3.Bila ruby telah terpasang dan Anda bisa menjalankan `ruby -v && gem -v` maka silahkan install Jekyll dan Bundler dengan cara : 
+3. Bila ruby telah terpasang dan Anda bisa menjalankan `ruby -v && gem -v` maka silahkan install Jekyll dan Bundler dengan cara : 
 ```
 gem install jekyll bundler
 ```
