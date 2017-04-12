@@ -1,5 +1,3 @@
-# Aturan dan cara berkontribusi di phpid-jakarta.github.io 
-
 Berikut beberapa aturan yang harus diikuti :
 
 
