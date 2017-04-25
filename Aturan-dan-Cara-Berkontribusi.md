@@ -13,7 +13,7 @@ Anda bisa berkontribusi menjadi penulis konten, pengembang fitur, fixing bug, ma
 2. Setiap artikel yang di publish akan di format dalam bentuk markdown, bila Anda belum paham apa itu markdown bisa baca [disini](https://guides.github.com/features/mastering-markdown/).
 3. Anda bisa juga menggunakan beberapa converter online untuk membuat markdown seperti [http://markitdown.medusis.com/](http://markitdown.medusis.com/) atau [https://word-to-markdown.herokuapp.com/](https://word-to-markdown.herokuapp.com/) untuk membuat markdown Anda sendiri.
 4. Bila Anda kesusahan untuk membuat markdown format, Anda bisa menulis di Ms.Word atau notepad dan biarkan mereka yang punya privilege yang akan men-formatkan tulisan Anda.
-5. Setiap post artikel markdown (.md) harus diawali dengan penjelasan `title`, `date`, `categories`, `tags`. Contoh : 
+5. Setiap post artikel markdown (.md) harus diawali dengan penjelasan `title`, `date`, `categories`, `tags`. contoh: 
 ```markdown
 ---
 layout: post
@@ -30,3 +30,12 @@ tags: [phpid jakarta, markdown, posting, dummy]
  + community
  + uncategories
 7. Untuk `tags` silahkan tambahkan setidaknya 4 tags dan gunakan tags yang simpel, pendek dan relevan dengan artikelnya. Tags ini akan digunakan sebagai keyword artikel tersebut.
+8. Untuk menambahkan snippet code bisa menggunakan seperti dibawah : 
+```
+{% highlight ruby %}
+def print_hi(name)
+  puts "Hi, #{name}"
+end
+print_hi('PhpId Jakarta')
+{% endhighlight %}
+```
