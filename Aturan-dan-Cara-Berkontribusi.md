@@ -13,4 +13,20 @@ Anda bisa berkontribusi menjadi penulis konten, pengembang fitur, fixing bug, ma
 2. Setiap artikel yang di publish akan di format dalam bentuk markdown, bila Anda belum paham apa itu markdown bisa baca [disini](https://guides.github.com/features/mastering-markdown/).
 3. Anda bisa juga menggunakan beberapa converter online untuk membuat markdown seperti [http://markitdown.medusis.com/](http://markitdown.medusis.com/) atau [https://word-to-markdown.herokuapp.com/](https://word-to-markdown.herokuapp.com/) untuk membuat markdown Anda sendiri.
 4. Bila Anda kesusahan untuk membuat markdown format, Anda bisa menulis di Ms.Word atau notepad dan biarkan mereka yang punya privilege yang akan men-formatkan tulisan Anda.
-5. Contoh artikel markdown bisa dilihat [disini](https://github.com/phpid-jakarta/phpid-jakarta.github.io/blob/master/_posts/2017-04-09-welcome-to-jekyll.markdown)
+5. Setiap post artikel markdown (.md) harus diawali dengan penjelasan `title`, `date`, `categories`, `tags`. Contoh : 
+```markdown
+---
+layout: post
+title:  Selamat datang di Php Indonesia Chapter Jakarta
+date:   2017-04-25 09:49:07 +0700
+categories: ["community"]
+tags: [phpid jakarta, markdown, posting, dummy]
+---
+```
+6. Untuk `categories` diharapkan tidak dibuat sendiri melainkan ikuti daftar kategori yang sudah kita sediakan, saat ini yang tersedia antara lain : 
+ + kulwap
+ + meetup
+ + tutorial
+ + community
+ + uncategories
+7. Untuk `tags` silahkan tambahkan setidaknya 4 tags dan gunakan tags yang simpel, pendek dan relevan dengan artikelnya. Tags ini akan digunakan sebagai keyword artikel tersebut.
