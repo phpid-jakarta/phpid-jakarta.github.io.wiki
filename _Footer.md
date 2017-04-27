@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/PhpIdJakarta-Website-brightgreen.svg?maxAge=3600)](https://phpid-jakarta.github.io/)
 [![Feed](https://img.shields.io/badge/PhpIdJakarta-Feed-orange.svg?maxAge=3600)](https://phpid-jakarta.github.io/feed.xml) 
 
-![PhpId-Jakarta](https://phpid-jakarta.github.io/assets/images/logo.png)
+![PhpId-Jakarta](https://phpid-jakarta.github.io/assets/images/phpid-jakarta.png)
 
 Copyright © 2017 - PHP Indonesia Chapter Jakarta
       
